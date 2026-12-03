@@ -14,3 +14,11 @@
 
 /* Remove decorative berry from services introduction only */
 .prestations-page .prestations-intro::after{content:none;display:none}
+
+/* Framboazetta speaks — scroll-synchronised golden lettering */
+.hero-scroll-stage .framboazetta-greeting{position:absolute;z-index:3;left:calc(clamp(20px,9vw,150px) + min(37vw,360px,55vh) + 12px);bottom:14%;width:min(36vw,460px);pointer-events:none;color:#79531f;font-family:Georgia,'Times New Roman',serif;text-shadow:0 0 8px #fff3bd,0 0 18px #ffe2a5,0 1px 2px #fff9e9;line-height:1.42;--g-start:.36;--g-speed:8}
+.framboazetta-greeting p{margin:0 0 .65em;font-size:clamp(16px,1.6vw,23px);opacity:clamp(0,calc((var(--hero-progress,0) - var(--g-start) - var(--g-delay,0))*var(--g-speed)),1);transform:translateY(calc((1 - clamp(0,calc((var(--hero-progress,0) - var(--g-start) - var(--g-delay,0))*var(--g-speed)),1))*10px));transition:opacity .22s ease,transform .3s ease}
+.framboazetta-greeting p:first-child{font-size:clamp(22px,2.4vw,36px);font-weight:600;--g-delay:0}.framboazetta-greeting p:nth-child(2){--g-delay:.09}.framboazetta-greeting p:last-child{--g-delay:.18;font-style:italic}
+.framboazetta-greeting [lang="en"]{display:none}html[lang="en"] .framboazetta-greeting [lang="fr"]{display:none}html[lang="en"] .framboazetta-greeting [lang="en"]{display:inline}
+@media(max-width:850px){.hero-scroll-stage .framboazetta-greeting{left:calc(5% + min(48vw,260px,43vh) + 4px);right:4%;width:auto;bottom:15%;--g-start:.69;--g-speed:15}.framboazetta-greeting p{font-size:clamp(13px,3.2vw,19px)}.framboazetta-greeting p:first-child{font-size:clamp(17px,4vw,25px)}.framboazetta-greeting p:nth-child(2){--g-delay:.045}.framboazetta-greeting p:last-child{--g-delay:.09}}
+@media(prefers-reduced-motion:reduce){.hero-scroll-stage .framboazetta-greeting{display:none}}
