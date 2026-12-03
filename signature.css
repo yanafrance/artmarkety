@@ -25,3 +25,11 @@
 
 /* Welcome composition — more space away from the raspberry leaves */
 @media(min-width:851px){.hero-scroll-stage .hero::before{left:clamp(12px,4vw,70px)}.hero-scroll-stage .framboazetta-greeting{left:calc(clamp(12px,4vw,70px) + min(37vw,360px,55vh) + 12px)}}
+
+/* Mobile welcome: greeting in the pale upper area, mascot below */
+@media(max-width:650px) and (orientation:portrait){
+.hero-scroll-stage .framboazetta-greeting{left:5%;right:auto;width:65%;top:12%;bottom:auto;text-align:center;color:#79531f}
+.framboazetta-greeting p{font-size:clamp(15px,4.2vw,22px);line-height:1.45}
+.framboazetta-greeting p:first-child{font-size:clamp(22px,6vw,32px)}
+.hero-scroll-stage .hero::before{left:7%;bottom:13%;width:min(52vw,280px,38vh)}
+}
