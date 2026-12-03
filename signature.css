@@ -22,3 +22,6 @@
 .framboazetta-greeting [lang="en"]{display:none}html[lang="en"] .framboazetta-greeting [lang="fr"]{display:none}html[lang="en"] .framboazetta-greeting [lang="en"]{display:inline}
 @media(max-width:850px){.hero-scroll-stage .framboazetta-greeting{left:calc(5% + min(48vw,260px,43vh) + 4px);right:4%;width:auto;bottom:15%;--g-start:.69;--g-speed:15}.framboazetta-greeting p{font-size:clamp(13px,3.2vw,19px)}.framboazetta-greeting p:first-child{font-size:clamp(17px,4vw,25px)}.framboazetta-greeting p:nth-child(2){--g-delay:.045}.framboazetta-greeting p:last-child{--g-delay:.09}}
 @media(prefers-reduced-motion:reduce){.hero-scroll-stage .framboazetta-greeting{display:none}}
+
+/* Welcome composition — more space away from the raspberry leaves */
+@media(min-width:851px){.hero-scroll-stage .hero::before{left:clamp(12px,4vw,70px)}.hero-scroll-stage .framboazetta-greeting{left:calc(clamp(12px,4vw,70px) + min(37vw,360px,55vh) + 12px)}}
