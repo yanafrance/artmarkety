@@ -11,3 +11,6 @@
 @media(max-width:850px){.hero-scroll-stage .hero::before{left:5%;bottom:12%;width:min(48vw,260px,43vh);opacity:clamp(0,calc((var(--hero-progress,0) - .69)*10),1)}}
 @media(max-width:650px){.contact-section::after,.prestations-contact::after,.detail-conversion::after,.closing::after{width:78px;height:78px;top:8px;right:12px}.contact-section h2,.prestations-contact h2,.detail-conversion h2,.closing h2{max-width:100%}.contact-section .section-label,.prestations-contact .section-label,.detail-conversion .section-label,.closing .section-label{min-height:44px;padding-right:82px}}
 @media(prefers-reduced-motion:reduce){.hero-scroll-stage .hero::before{display:none}.contact-section::after,.prestations-contact::after,.detail-conversion::after,.closing::after{background-image:url('framboisette-static.png')}}
+
+/* Remove decorative berry from services introduction only */
+.prestations-page .prestations-intro::after{content:none;display:none}
